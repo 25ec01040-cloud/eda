@@ -52,3 +52,8 @@ min     2.00000   0.000000   0.000000
 75%     4.25000   4.000000  12.255000
 max     5.00000   5.000000  24.150000
 
+## E8: Output Resistance
+---------------------
+Highest VGS = 5.0 V
+Average gd in saturation = 0.6667 mS
+Output resistance ro = 1.50 kOhm
